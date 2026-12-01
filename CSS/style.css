@@ -1,0 +1,298 @@
+header{
+    background-color: #1B365D;
+    padding: 10px 40px;
+    color: white;
+    font-family: JetBrains Mono, monospace;
+}
+footer{
+    background-color: #1B365D;
+    padding: 7px 40px;
+    color: white;
+    font-family: JetBrains Mono, monospace;
+    text-align: center;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    flex: 1;
+}
+
+.alerta-estoque {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-fechar-alerta {
+    background: none;
+    border: none;
+    color: #856404;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px;
+    transition: opacity 0.2s;
+}
+
+.btn-fechar-alerta:hover {
+    opacity: 0.6;
+}
+
+.topo-pagina {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 25px;
+}
+
+.titulo-produtos {
+    color: #005b9f;
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.grupo-botoes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-outline {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #555555;
+    border: 1px solid #cccccc;
+    border-radius: 50px;
+    padding: 10px 26px;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+    background-color: #f4f4f4;
+    border-color: #999999;
+    color: #111111;
+}
+
+.form-busca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form-busca input {
+    padding: 8px 16px;
+    border: 1px solid #cccccc;
+    border-radius: 50px;
+    width: 280px;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-busca input:focus {
+    border-color: #005b9f;
+}
+
+.btn-pesquisar {
+    background-color: #1b365d;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-pesquisar:hover {
+    background-color: #122540;
+}
+
+.btn-limpar {
+    color: #666666;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 12px;
+}
+
+.btn-limpar:hover {
+    text-decoration: underline;
+}
+
+.tabela-wrapper {
+    background-color: #efefef;
+    border-radius: 16px;
+    min-height: 360px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+    border: 1px solid #dcdcdc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+thead {
+    background-color: #1b365d;
+    color: #ffffff;
+}
+
+thead th {
+    padding: 18px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+tbody td {
+    padding: 16px 15px;
+    color: #555555;
+    font-size: 17px;
+}
+
+.coluna-acoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-editar {
+    display: inline-block;
+    background-color: #e6f7ff;
+    color: #4db8ff;
+    border: 1px solid #80d4ff;
+    border-radius: 50px;
+    padding: 6px 22px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-editar:hover {
+    background-color: #cceeff;
+}
+
+.btn-excluir {
+    display: inline-block;
+    background-color: #ffe6e6;
+    color: #ff1a1a;
+    border: 1px solid #ff8080;
+    border-radius: 50px;
+    padding: 6px 20px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-excluir:hover {
+    background-color: #ffcccc;
+}
+
+.sem-registros {
+    padding: 40px;
+    color: #777777;
+}
+
+.mensagem {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #666666;
+}
+.form-card {
+    background-color: #efefef;
+    border: 1px solid #dcdcdc;
+    border-radius: 16px;
+    padding: 32px;
+    max-width: 650px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.form-cadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-form label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1b365d;
+}
+
+.campo-form input {
+    padding: 10px 16px;
+    border: 1px solid #cccccc;
+    border-radius: 50px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.campo-form input:focus {
+    border-color: #005b9f;
+}
+
+.acoes-form {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.acoes-form .btn-pesquisar {
+    padding: 10px 28px;
+    font-size: 15px;
+}
+.campo-form select {
+    padding: 10px 16px;
+    border: 1px solid #cccccc;
+    border-radius: 50px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.campo-form select:focus {
+    border-color: #005b9f;
+}
